@@ -1,0 +1,1092 @@
+{
+  "generated_at": "2026-11-30T20:37:52.261896Z",
+  "scope_label": "Tech consulting · Argentina",
+  "country": "AR",
+  "own": {
+    "domain": "raona.com",
+    "score": null,
+    "title": "",
+    "snippet": "",
+    "source": "self",
+    "url": "https://raona.com",
+    "name": "Raona",
+    "metrics": {
+      "reddit": {
+        "total": 0,
+        "hits": []
+      },
+      "meta_ads": {
+        "total": 0,
+        "ads": [],
+        "scope": null,
+        "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Raona&search_type=keyword_unordered&media_type=all"
+      },
+      "pagespeed": {},
+      "hn": {
+        "total": 868,
+        "hits": [
+          {
+            "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-30T14:38:22Z"
+          },
+          {
+            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-30T04:12:42Z"
+          },
+          {
+            "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-29T19:46:54Z"
+          },
+          {
+            "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-29T15:42:26Z"
+          },
+          {
+            "title": "Db-mutex – A distributed mutex using just a Postgres/MySQL table",
+            "url": "https://github.com/rishi-rana/db-mutex",
+            "points": 3,
+            "comments": 0,
+            "date": "2026-11-29T02:12:15Z"
+          },
+          {
+            "title": "Show HN: Map of the Small Web",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-29T00:52:56Z"
+          },
+          {
+            "title": "Show HN: Lanlan Jam – a multiplayer DJ booth in the browser",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-29T00:36:22Z"
+          },
+          {
+            "title": "Show HN: A local-first AI memory for your video footage",
+            "url": "",
+            "points": null,
+            "comments": null,
+            "date": "2026-11-29T00:15:01Z"
+          }
+        ]
+      },
+      "google_ads": {
+        "ads_visible": null,
+        "verified_advertiser": null,
+        "deep_link": "https://adstransparency.google.com/?region=AR&domain=raona.com"
+      },
+      "wayback_first": "20030305165433",
+      "feed_url": "https://raona.com/feed/",
+      "tech_stack": [
+        "Elementor",
+        "Google Tag Manager",
+        "HubSpot",
+        "Meta Pixel",
+        "Nginx",
+        "WP Rocket",
+        "WordPress"
+      ],
+      "github": {
+        "name": "Raona Enginyers, S.L.",
+        "public_repos": 8,
+        "followers": 1,
+        "total_stars": 2,
+        "total_forks": 8,
+        "recent_active_repos": 0,
+        "top_languages": [
+          [
+            "C#",
+            1
+          ],
+          [
+            "PowerShell",
+            1
+          ],
+          [
+            "HTML",
+            1
+          ]
+        ],
+        "created_at": "2019-07-16T10:28:58Z"
+      },
+      "gdelt": {
+        "total": 0,
+        "hits": []
+      },
+      "blog": {
+        "total_entries_in_feed": 10,
+        "posts_last_90d": 10,
+        "recent_titles": [
+          "Tres cosas que tu intranet ya puede hacer con IA (con seguridad)",
+          "Mantener no es aprovechar: el gasto tecnológico que nadie revisa",
+          "Del pay per view al pay per prompt: ¿quién paga la fiesta de la IA?",
+          "Cómo implementar SharePoint en una empresa: guía paso a paso",
+          "¿Por qué nadie entra en tu intranet?",
+          "La mejor IA también puede ser la equivocada",
+          "Ya no construyo informes, los audito",
+          "Lecciones aprendidas acompañando organizaciones en procesos de cambio"
+        ],
+        "feed_url": "https://raona.com/feed/"
+      },
+      "age_years": 23.9
+    },
+    "voice_total": 868,
+    "voice_share_pct": 0.4
+  },
+  "competitors": [
+    {
+      "domain": "baufest.com",
+      "name": "Baufest",
+      "name_override": "Baufest",
+      "note": "Consultora argentina con práctica de Modern Workplace y M365",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://baufest.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Baufest&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "hn": {
+          "total": 311,
+          "hits": [
+            {
+              "title": "Canard Digérateur de Vaucanson (Vaucanson's Digesting Duck)",
+              "url": "https://www.atlasobscura.com/places/canard-digerateur-de-vaucanson-vaucansons-digesting-duck",
+              "points": 1,
+              "comments": 0,
+              "date": "2026-11-30T18:29:15Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T18:19:59Z"
+            },
+            {
+              "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T15:14:21Z"
+            },
+            {
+              "title": "Ask HN: Lets say AES is broken, and AI does crack it (Soon)",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T14:54:08Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T14:28:33Z"
+            },
+            {
+              "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T13:00:38Z"
+            },
+            {
+              "title": "Looped Models are Fast Multi-Token Predictors",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T11:46:35Z"
+            },
+            {
+              "title": "Why I can't sell you a €1 email inbox",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T08:22:53Z"
+            }
+          ]
+        },
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=baufest.com"
+        },
+        "tech_stack": [
+          "Next.js"
+        ],
+        "github": {
+          "name": "Baufest",
+          "public_repos": 12,
+          "followers": 61,
+          "total_stars": 0,
+          "total_forks": 2,
+          "recent_active_repos": 2,
+          "top_languages": [
+            [
+              "Python",
+              5
+            ],
+            [
+              "TypeScript",
+              2
+            ],
+            [
+              "JavaScript",
+              1
+            ],
+            [
+              "HTML",
+              1
+            ]
+          ],
+          "created_at": "2023-08-23T15:44:19Z"
+        },
+        "wayback_first": "19980123020759",
+        "feed_url": null,
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 28.9
+      },
+      "voice_total": 311,
+      "voice_share_pct": 0.1
+    },
+    {
+      "domain": "snoopconsulting.com",
+      "name": "Snoop Consulting",
+      "name_override": "Snoop Consulting",
+      "note": "Microsoft Gold Partner en Argentina, foco Cloud y Workplace",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://snoopconsulting.com",
+      "metrics": {
+        "pagespeed": {},
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Snoop+Consulting&search_type=keyword_unordered&media_type=all"
+        },
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "tech_stack": [
+          "Google Tag Manager",
+          "Nginx",
+          "WordPress"
+        ],
+        "feed_url": "https://snoopconsulting.com/feed/",
+        "hn": {
+          "total": 14,
+          "hits": [
+            {
+              "title": "Anthropic candidates face blunt money question",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-08-24T12:14:36Z"
+            },
+            {
+              "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-08-19T03:19:41Z"
+            },
+            {
+              "title": "Nashville uses eminent domain to block data center near zoo",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-08-06T12:24:44Z"
+            },
+            {
+              "title": "Protesting Flock, Arizona Man Presents Plan to Surveil Government Officials",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-07-28T17:22:33Z"
+            },
+            {
+              "title": "Passkeys were invented by engineers with zero understanding of consumer brain",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-07-22T15:40:48Z"
+            },
+            {
+              "title": "This blog is written in en-GB",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-07-02T13:33:13Z"
+            },
+            {
+              "title": "Investigating how prompt politeness affects LLM accuracy (2025)",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-05-29T07:35:40Z"
+            },
+            {
+              "title": "Meta's embrace of AI is making its employees miserable",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-05-10T00:15:54Z"
+            }
+          ]
+        },
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=snoopconsulting.com"
+        },
+        "github": {
+          "name": "Snoop-Consulting",
+          "public_repos": 0,
+          "followers": 0,
+          "total_stars": 0,
+          "total_forks": 0,
+          "recent_active_repos": 0,
+          "top_languages": [],
+          "created_at": "2026-09-22T17:13:31Z"
+        },
+        "wayback_first": "20040226155141",
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {
+          "total_entries_in_feed": 10,
+          "posts_last_90d": 5,
+          "recent_titles": [
+            "Más allá del Hype de la IA: Por qué vender tecnología ya no alcanza (y cómo empaquetar valor real)",
+            "Snoop Consulting fue elegida finalista en dos categorías de los Premios Sadosky 2026",
+            "Mano a mano con Adam Smith: «El mercado se olvidó de la ética, la justicia y el propósito»",
+            "¿Tu empresa está atrapada en la «Trampa del Acuerdo»? Descubrí cómo Docusign IAM revoluciona la gestión de contratos",
+            "Desarrollo de software agéntico (AI-SDLC): La fórmula para escalar sin caos operativo",
+            "El secreto de ClickUp para escalar su propio marketing",
+            "Es la demanda, estúpido",
+            "Cómo recuperar miles de horas al año"
+          ],
+          "feed_url": "https://snoopconsulting.com/feed/"
+        },
+        "age_years": 22.9
+      },
+      "voice_total": 14,
+      "voice_share_pct": 0.0
+    },
+    {
+      "domain": "practia.global",
+      "name": "Practia",
+      "name_override": "Practia",
+      "note": "Consultora de origen argentino con presencia regional",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://practia.global",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Practia&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "tech_stack": [
+          "Elementor",
+          "WordPress"
+        ],
+        "feed_url": "https://practia.global/feed/",
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=practia.global"
+        },
+        "hn": {
+          "total": 57889,
+          "hits": [
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:35:21Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:34:41Z"
+            },
+            {
+              "title": "[dead]",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:34:25Z"
+            },
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:29:33Z"
+            },
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:27:47Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:23:54Z"
+            },
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:18:01Z"
+            },
+            {
+              "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:15:21Z"
+            }
+          ]
+        },
+        "github": {
+          "name": "Practia",
+          "public_repos": 0,
+          "followers": 0,
+          "total_stars": 0,
+          "total_forks": 0,
+          "recent_active_repos": 0,
+          "top_languages": [],
+          "created_at": "2018-10-31T12:21:42Z"
+        },
+        "wayback_first": "20161117063710",
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {
+          "total_entries_in_feed": 10,
+          "posts_last_90d": 10,
+          "recent_titles": [
+            "Equipes adaptativas: a melhor alternativa para cada desafio",
+            "Gestão adaptativa: o melhor do gerenciamento de projetos e os benefícios da agilidade",
+            "A evolução das PMOs na era da IA",
+            "Adopción y uso de inteligencia artificial en el mercado financiero",
+            "De piloto a escala, la verdadera tecnología en el mercado financiero",
+            "De piloto a escala, la verdadera tecnología en el mercado financiero",
+            "Gobierno y confianza: la nueva infraestructura invisible en banca",
+            "Banca en LATAM: una región con oportunidades, pero sin una única ruta"
+          ],
+          "feed_url": "https://practia.global/feed/"
+        },
+        "age_years": 10.9
+      },
+      "voice_total": 57889,
+      "voice_share_pct": 27.5
+    },
+    {
+      "domain": "hexacta.com",
+      "name": "Hexacta",
+      "name_override": "Hexacta",
+      "note": "Software factory argentina con servicios M365 y custom dev",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://hexacta.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Hexacta&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "tech_stack": [],
+        "feed_url": null,
+        "hn": {
+          "total": 751,
+          "hits": [
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:31:34Z"
+            },
+            {
+              "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:30:50Z"
+            },
+            {
+              "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:30:45Z"
+            },
+            {
+              "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:29:41Z"
+            },
+            {
+              "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+              "url": "https://humandex.ai/hn",
+              "points": 2,
+              "comments": 0,
+              "date": "2026-11-30T20:21:42Z"
+            },
+            {
+              "title": "CrowdGPT – A Collaboratively Trained AI",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:18:38Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:18:02Z"
+            },
+            {
+              "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:10:45Z"
+            }
+          ]
+        },
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=hexacta.com"
+        },
+        "wayback_first": "20001019064911",
+        "github": {
+          "name": "Hexacta",
+          "public_repos": 68,
+          "followers": 3,
+          "total_stars": 184,
+          "total_forks": 56,
+          "recent_active_repos": 0,
+          "top_languages": [
+            [
+              "JavaScript",
+              26
+            ],
+            [
+              "Python",
+              5
+            ],
+            [
+              "Java",
+              5
+            ],
+            [
+              "Ruby",
+              5
+            ],
+            [
+              "C#",
+              4
+            ]
+          ],
+          "created_at": "2011-12-05T13:07:48Z"
+        },
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 26.9
+      },
+      "voice_total": 751,
+      "voice_share_pct": 0.4
+    },
+    {
+      "domain": "lagash.com",
+      "name": "Lagash",
+      "name_override": "Lagash",
+      "note": "LatAm tech consultancy con práctica Microsoft",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://lagash.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Lagash&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "tech_stack": [],
+        "github": null,
+        "hn": {
+          "total": 7,
+          "hits": [
+            {
+              "title": "Armenia Notes",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-02T18:51:28Z"
+            },
+            {
+              "title": "US boy names that became girl names and vice versa",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-02T18:48:20Z"
+            },
+            {
+              "title": "Don't be the out of touch Kung Fu master",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-09-13T05:05:18Z"
+            },
+            {
+              "title": "Show HN: AI Brand Visibility for Free Forever",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-09-10T15:36:17Z"
+            },
+            {
+              "title": "Show HN: SagaShield – ACID transactions and security guardrails for AI agents",
+              "url": "https://github.com/sebastianmechno-sys/sagashield",
+              "points": 1,
+              "comments": 0,
+              "date": "2026-09-08T22:16:00Z"
+            },
+            {
+              "title": "Doomscrolling ourselves to death",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-09-06T23:05:08Z"
+            },
+            {
+              "title": "How the God of Israel Was Born",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-07-24T13:47:42Z"
+            }
+          ]
+        },
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=lagash.com"
+        },
+        "feed_url": null,
+        "wayback_first": "20010201083400",
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 25.9
+      },
+      "voice_total": 7,
+      "voice_share_pct": 0.0
+    },
+    {
+      "domain": "algeiba.com",
+      "name": "Algeiba",
+      "name_override": "Algeiba",
+      "note": "Microsoft Partner argentino, foco corporativo",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://algeiba.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Algeiba&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "tech_stack": [],
+        "feed_url": null,
+        "github": null,
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=algeiba.com"
+        },
+        "hn": {
+          "total": 13,
+          "hits": [
+            {
+              "title": "A 5090 has more transistors than existed on the planet in 1972",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:44:42Z"
+            },
+            {
+              "title": "People report Claude sabotages any ML-related projects/tasks",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T15:02:29Z"
+            },
+            {
+              "title": "Roc version 0.1.0, eight years in the making",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T14:27:01Z"
+            },
+            {
+              "title": "Sudoku's Hidden Rule",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T12:51:18Z"
+            },
+            {
+              "title": "So you want to build a mainstream formally verifiable language",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T12:17:16Z"
+            },
+            {
+              "title": "Post-quantum encryption adoption",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T09:10:29Z"
+            },
+            {
+              "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T02:57:24Z"
+            },
+            {
+              "title": "So you want to build a mainstream formally verifiable language",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T02:11:19Z"
+            }
+          ]
+        },
+        "wayback_first": "20140517015820",
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 12.9
+      },
+      "voice_total": 13,
+      "voice_share_pct": 0.0
+    },
+    {
+      "domain": "globant.com",
+      "name": "Globant",
+      "name_override": "Globant",
+      "note": "Player grande de referencia (no competidor directo pero marca el techo)",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://globant.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Globant&search_type=keyword_unordered&media_type=all"
+        },
+        "pagespeed": {},
+        "feed_url": null,
+        "tech_stack": [],
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=globant.com"
+        },
+        "wayback_first": "20010720182509",
+        "hn": {
+          "total": 9470,
+          "hits": [
+            {
+              "title": "Post-quantum encryption adoption",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:22:01Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:15:42Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:42:55Z"
+            },
+            {
+              "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:40:26Z"
+            },
+            {
+              "title": "AI is now smarter than me",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:27:06Z"
+            },
+            {
+              "title": "A 5090 has more transistors than existed on the planet in 1972",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:12:31Z"
+            },
+            {
+              "title": "Post-quantum encryption adoption",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:07:12Z"
+            },
+            {
+              "title": "Post-quantum encryption adoption",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T19:04:58Z"
+            }
+          ]
+        },
+        "github": {
+          "name": "Globant",
+          "public_repos": 1,
+          "followers": 65,
+          "total_stars": 0,
+          "total_forks": 0,
+          "recent_active_repos": 0,
+          "top_languages": [
+            [
+              "Python",
+              1
+            ]
+          ],
+          "created_at": "2010-09-15T21:16:05Z"
+        },
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 25.9
+      },
+      "voice_total": 9470,
+      "voice_share_pct": 4.5
+    },
+    {
+      "domain": "intersystec.com",
+      "name": "Intersys",
+      "name_override": "Intersys",
+      "note": "Microsoft Partner argentino",
+      "source": "seed",
+      "score": 1,
+      "title": "",
+      "snippet": "",
+      "url": "https://intersystec.com",
+      "metrics": {
+        "reddit": {
+          "total": 0,
+          "hits": []
+        },
+        "meta_ads": {
+          "total": 0,
+          "ads": [],
+          "scope": null,
+          "deep_link": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=AR&q=Intersys&search_type=keyword_unordered&media_type=all"
+        },
+        "feed_url": null,
+        "tech_stack": [],
+        "pagespeed": {},
+        "github": null,
+        "google_ads": {
+          "ads_visible": null,
+          "verified_advertiser": null,
+          "deep_link": "https://adstransparency.google.com/?region=AR&domain=intersystec.com"
+        },
+        "hn": {
+          "total": 140929,
+          "hits": [
+            {
+              "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:36:55Z"
+            },
+            {
+              "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:34:55Z"
+            },
+            {
+              "title": "A 5090 has more transistors than existed on the planet in 1972",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:33:05Z"
+            },
+            {
+              "title": "We Must Pace the Frontier, Part 2",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:32:38Z"
+            },
+            {
+              "title": "An open-source version of z-biotics",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:30:05Z"
+            },
+            {
+              "title": "Lenny's Podcast: Coding is solved–now what do we do?",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:29:34Z"
+            },
+            {
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:27:47Z"
+            },
+            {
+              "title": "Sudoku's Hidden Rule",
+              "url": "",
+              "points": null,
+              "comments": null,
+              "date": "2026-11-30T20:26:15Z"
+            }
+          ]
+        },
+        "wayback_first": "20011203045021",
+        "gdelt": {
+          "total": 0,
+          "hits": []
+        },
+        "blog": {},
+        "age_years": 25.9
+      },
+      "voice_total": 140929,
+      "voice_share_pct": 67.0
+    }
+  ],
+  "insights": [
+    {
+      "title": "Share of voice bajo (posición #4)",
+      "body": "Los tres líderes —Intersys, Practia, Globant— concentran la conversación en HN + Reddit + prensa global.",
+      "severity": "info"
+    }
+  ]
+}
